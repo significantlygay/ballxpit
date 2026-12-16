@@ -1,0 +1,102 @@
+evolution,update,recipe,ingredient_1,ingredient_2,ingredient_3,ingredient_4,num_ingredients
+Assassin,Base Game,1,Dark,Iron,,,2
+Assassin,Base Game,2,Ghost,Iron,,,2
+Berserk,Base Game,1,Bleed,Charm,,,2
+Berserk,Base Game,2,Burn,Charm,,,2
+Black Hole,Base Game,1,Sun,Dark,,,2
+Blizzard,Base Game,1,Freeze,Lightning,,,2
+Blizzard,Base Game,2,Freeze,Wind,,,2
+Bomb,Base Game,1,Burn,Iron,,,2
+Flash,Base Game,1,Light,Lightning,,,2
+Flicker,Base Game,1,Dark,Light,,,2
+Freeze Ray,Base Game,1,Freeze,Laser,,,2
+Frozen Flame,Base Game,1,Burn,Freeze,,,2
+Glacier,Base Game,1,Freeze,Earthquake,,,2
+Hemorrhage,Base Game,1,Bleed,Iron,,,2
+Holy Laser,Base Game,1,Laser (Horizontal),Laser (Vertical),,,2
+Incubus,Base Game,1,Charm,Dark,,,2
+Inferno,Base Game,1,Burn,Wind,,,2
+Laser Beam,Base Game,1,Laser,Light,,,2
+Leech,Base Game,1,Bleed,Brood Mother,,,2
+Lightning Rod,Base Game,1,Lightning,Iron,,,2
+Lovestruck,Base Game,1,Charm,Light,,,2
+Maggot,Base Game,1,Brood Mother,Cell,,,2
+Magma,Base Game,1,Burn,Earthquake,,,2
+Mosquito King,Base Game,1,Vampire,Brood Mother,,,2
+Mosquito Swarm,Base Game,1,Vampire,Egg Sac,,,2
+Nosferatu,Base Game,1,Vampire Lord,Mosquito King,Spider Queen,,3
+Noxious,Base Game,1,Poison,Wind,,,2
+Noxious,Base Game,2,Dark,Wind,,,2
+Nuclear Bomb,Base Game,1,Bomb,Poison,,,2
+Overgrowth,Base Game,1,Cell,Earthquake,,,2
+Phantom,Base Game,1,Dark,Ghost,,,2
+Radiation Beam,Base Game,1,Cell,Laser,,,2
+Radiation Beam,Base Game,2,Poison,Laser,,,2
+Sacrifice,Base Game,1,Bleed,Dark,,,2
+Sandstorm,Base Game,1,Earthquake,Wind,,,2
+Satan,Base Game,1,Incubus,Succubus,,,2
+Shotgun,Base Game,1,Iron,Egg Sac,,,2
+Soul Sucker,Base Game,1,Vampire,Ghost,,,2
+Spider Queen,Base Game,1,Brood Mother,Egg Sac,,,2
+Storm,Base Game,1,Lightning,Wind,,,2
+Succubus,Base Game,1,Charm,Vampire,,,2
+Sun,Base Game,1,Burn,Light,,,2
+Swamp,Base Game,1,Poison,Earthquake,,,2
+Vampire Lord,Base Game,1,Bleed,Vampire,,,2
+Vampire Lord,Base Game,2,Dark,Vampire,,,2
+Virus,Base Game,1,Cell,Poison,,,2
+Virus,Base Game,2,Ghost,Poison,,,2
+Voluptuous Egg Sac,Base Game,1,Cell,Maggot,,,2
+Voluptuous Egg Sac,Base Game,2,Cell,Egg Sac,,,2
+Wraith,Base Game,1,Freeze,Ghost,,,2
+Banished Flame,Regal,1,Burn,Dark,,,2
+Brimstone,Regal,1,Burn,Stone,,,2
+Brimstone,Regal,2,Burn,Poison,,,2
+Catapult,Regal,1,Egg Sac,Stone,,,2
+Fireworks,Regal,1,Burn,Egg Sac,,,2
+Landslide,Regal,1,Earthquake,Stone,,,2
+Laser Cutter,Regal,1,Steel,Laser,,,2
+Steel,Regal,1,Iron,Stone,,,2
+Banshee,Shadow,1,Phantom,Wraith,,,2
+Erosion,Shadow,1,Time,Wind,,,2
+Heart Swallower,Shadow,1,Bleed,Ghost,,,2
+Reaper,Shadow,1,Soul Sucker,Heart Swallower,,,2
+Sniper,Shadow,1,Shotgun,Assassin,,,2
+Time Bomb,Shadow,1,Time,Bomb,,,2
+Timestop,Shadow,1,Time,Freeze,,,2
+Venom,Shadow,1,Poison,Freeze,,,2
+Warp,Shadow,1,Time,Light,,,2
+X Ray,Shadow,1,Holy Laser,Laser Beam,,,2
+Armageddon,Naturalist,1,Inferno,Storm,,,2
+Drill,Naturalist,1,Earthquake,Iron,,,2
+Elemental,Naturalist,1,Burn,Wind,Freeze,Earthquake,4
+Flesh Mound,Naturalist,1,Brood Mother,Flesh,,,2
+Lightning Bug,Naturalist,1,Lightning,Brood Mother,,,2
+Mosquito Kingdom,Naturalist,1,Mosquito King,Mosquito Swarm,,,2
+Offspring,Naturalist,1,Cell,Flesh,,,2
+Petrify,Naturalist,1,Stone,Flesh,,,2
+Tumor,Naturalist,1,Radiation Beam,Flesh,,,2
+Zombie,Naturalist,1,Vampire,Flesh,,,2
+Ash,Risen Ballbylon DLC,1,Wood,Burn,,,2
+Bullet,Risen Ballbylon DLC,1,Iron,Force,,,2
+Fruit,Risen Ballbylon DLC,1,Wood,Cell,,,2
+Gale Force,Risen Ballbylon DLC,1,Wind,Force,,,2
+Hedgehog,Risen Ballbylon DLC,1,Beast,Bleed,,,2
+Ironwood,Risen Ballbylon DLC,1,Iron,Wood,,,2
+Ivy,Risen Ballbylon DLC,1,Wood,Poison,,,2
+Kaiju,Risen Ballbylon DLC,1,Beast,Earthquake,,,2
+Misfortune,Risen Ballbylon DLC,1,Dark,Force,,,2
+Mudslide,Risen Ballbylon DLC,1,Landslide,Water,,,2
+Mudslide,Risen Ballbylon DLC,2,Lightning,Water,,,2
+Mudslide,Risen Ballbylon DLC,3,Sandstorm,Water,,,2
+Rot,Risen Ballbylon DLC,1,Water,Wood,,,2
+Siren,Risen Ballbylon DLC,1,Water,Charm,,,2
+Siren,Risen Ballbylon DLC,2,Water,Ghost,,,2
+Stalagmite,Risen Ballbylon DLC,1,Force,Earthquake,,,2
+Steam,Risen Ballbylon DLC,1,Water,Burn,,,2
+Thunderbird,Risen Ballbylon DLC,1,Lightning,Beast,,,2
+Tsunami,Risen Ballbylon DLC,1,Water,Earthquake,,,2
+Water Bug,Risen Ballbylon DLC,1,Water,Brood Mother,,,2
+Waterfall,Risen Ballbylon DLC,1,Water,Force,,,2
+Werewolf,Risen Ballbylon DLC,1,Beast,Vampire,,,2
+Wolfpack,Risen Ballbylon DLC,1,Beast,Brood Mother,,,2

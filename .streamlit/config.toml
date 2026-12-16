@@ -1,0 +1,11 @@
+[theme]
+base = "dark"
+primaryColor = "#ff4b8b"
+backgroundColor = "#1a1325"
+secondaryBackgroundColor = "#2a1f3d"
+textColor = "#f5f0ff"
+font = "VT323:https://fonts.googleapis.com/css2?family=VT323&display=swap"
+headingFont = "VT323:https://fonts.googleapis.com/css2?family=VT323&display=swap"
+baseFontSize = 24
+
+
